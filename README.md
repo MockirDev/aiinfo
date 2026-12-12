@@ -29,14 +29,14 @@ git clone https://github.com/mockirdev/aiinfo
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -r aiinfo-skill/aiinfo ~/.claude/skills/
+cp -r aiinfo/aiinfo ~/.claude/skills/
 ```
 
 **Claude Code, for one project:**
 
 ```bash
 mkdir -p .claude/skills
-cp -r aiinfo-skill/aiinfo .claude/skills/
+cp -r aiinfo/aiinfo .claude/skills/
 ```
 
 **Other tools:** if your tool loads skills in the `SKILL.md` format, copy the `aiinfo` folder into that tool's skills directory.
@@ -112,7 +112,7 @@ If your tool does not load skills, you can still use the idea. Paste this block 
 Skill'in Türkçe sürümü `tr/aiinfo/SKILL.md` dosyasındadır. Kurmak için `aiinfo` yerine `tr/aiinfo` klasörünü kopyalayın:
 
 ```bash
-cp -r aiinfo-skill/tr/aiinfo ~/.claude/skills/
+cp -r aiinfo/tr/aiinfo ~/.claude/skills/
 ```
 
 ## License
