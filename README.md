@@ -22,7 +22,7 @@ A new AI session knows nothing about your project. It either spends time explori
 Clone the repository:
 
 ```bash
-git clone https://github.com/mockirdev/aiinfo-skill.git
+git clone https://github.com/mockirdev/aiinfo
 ```
 
 **Claude Code, for all your projects:**
